@@ -1,0 +1,62 @@
+== VirtualBox 5.0.20 r106931 ==
+* General
+** Advanced
+*** Shared Clipboard:  Bidirectional
+*** Drag’n’Drop:  Bidirectional
+* System (not sure which are standard)
+** Motherboard
+*** 2040 MB
+*** Boot:  Optical, Hard Disk
+*** PIIX3
+*** USB Tablet
+*** Enable I/O APIC
+*** Hardware Clock in UTC time
+** Processor
+*** Two CPUs
+*** Execution Cap:  100%
+*** Enable PAE/NX
+*** Paravirtualization Interface:  Legacy
+*** Hardware Virtualization:  Enable VT-x/AMD-V, Enable Nested Paging
+* Display
+** 24 MB
+** 3D acceleration enabled (probably don’t want or need this)
+* Storage
+** SATA controller, radagast.vdi:  80.0 GB, dynamically allocated
+* Network
+** NAT
+* Shared Folders
+** C_DRIVE  c:\  full access, not auto mount
+== Ubuntu 16.04 ==
+* Set up to login automatically.
+** It stopped working.  Later went into settings, turned it off and on, then it worked.
+* Sudo:  /etc/sudoers.d/sclark (owner root.root, mode 0440):
+** sclark ALL = (ALL:ALL) NOPASSWD: ALL
+* Mount host filesystem:  /etc/fstab: 
+** Ran into some trouble, it wouldn’t boot but went into single user mode (“emergency mode”).  This seems due to the attempt to auto mount C_DRIVE.  Changed the option from auto to noauto and mounted by hand after boot.  Works just fine.  I can’t find any option to mount it later in the boot process.
+** C_DRIVE /mnt/host vboxsf rw,uid=sclark,gid=sclark,noauto 0 0
+* Misc. setup:
+** Remove crap icons in task bar, add terminal
+** Change terminal font size to 10
+* Settings
+** Appearance
+*** Shrink Launcher icon size
+*** Do not auto-hide Launcher; I can’t get the mouse to make it appear.
+*** Show menus in the window’s title bar
+** Brightness & Lock
+*** Never turn screen off
+*** Turn off screen lock
+** Security & Privacy
+*** Files & Applications – Turn off Record file and application usage
+*** Search – Turn off online search results
+** Details –> Removable Media
+*** Never prompt or start programs
+* Install packages:  (sudo apt-get install)
+** git
+** vim-gnome
+** metacity (old, lightweight window manager)
+** synaptic (old package manager graphical front end)
+* Set up bin directory etc.
+** Get bin repo from Github
+** Make symlinks for .bash_aliases and .vimrc
+To Do:
+* Actually switch to metacity
