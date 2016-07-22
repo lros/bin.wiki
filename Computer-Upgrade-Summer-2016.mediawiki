@@ -1,5 +1,6 @@
 == Memory ==
 Currently installed:  2 x 2GB
+
 Memory compatibility list, 4Gb modules:
 {|
 ! DDR3 MHz !! No. !! Supplier !! P/N !! SS/DS
@@ -42,4 +43,4 @@ On Amazon, looks like 250GB drives go for around $60-70 and 480-500GB drives go 
 Some SSDs are faster than others and cost more; I would probably be fine with slower/cheaper.
 
 On both Amazon and Memory America, a Crucial 480GB BX200 (non-fancy) is about $120.
-That's what I'd get at this moment.
+Right now I'd go with that.
