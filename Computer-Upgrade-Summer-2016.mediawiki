@@ -1,0 +1,45 @@
+== Memory ==
+Currently installed:  2 x 2GB
+Memory compatibility list, 4Gb modules:
+{|
+! DDR3 MHz !! No. !! Supplier !! P/N !! SS/DS
+|-
+| 1600 || KET16D1 || Kingston || KHX1600C9D3K3/12GX || DS
+|-
+| 1333 || H13D1 || Hynix || HMT351U6AFR8C-H9 || DS
+|-
+| 1333 || S13D1 || Samsung || M378B5273CHO-CH9 || DS
+|-
+| 1066 || K10D1 || Kingston || KVR1066D3N7/4G || DS
+|}
+
+Online availability (started on Amazon):
+
+1600 Kingston:  It’s a package of 3 x 4Gb sticks.
+* Amazon - $424.65, sold by “takagi_JAPAN”.  It looks like KHX1600C9D3/4G is the same item sold singly for $335.13 or $60 used.
+* Memory America does not appear to have it.
+* I'd hazard a guess that the pack of 3 is intended for MacBooks and the high price is because not a lot of memory is compatible with MacBooks.
+
+1333 Hynix
+* Amazon has a slightly different P/N HMT351U6BFR8C-H9 for $16.86 + $4.48 shipping by GoldenRAM.
+* Memory America has it for $17.50
+
+1333 Samsung
+* Amazon has a slightly different P/N M378B5273DH0-CH9 for $15.76 + 4.48 shipping by Samsung.  Actually sold by A-Tech Components.
+* Memory America does not have it
+
+1066 Kingston
+* Amazon - $29.95 sold by Arch Memory
+
+Right now I'd go with the 1333 Hynix from Memory America.
+
+== Solid State Disk ==
+
+Currently installed:
+* 176 GB used out of 465 GB
+* 66.3 GB used out of 149 GB
+On Amazon, looks like 250GB drives go for around $60-70 and 480-500GB drives go for over $100.
+Some SSDs are faster than others and cost more; I would probably be fine with slower/cheaper.
+
+On both Amazon and Memory America, a Crucial 480GB BX200 (non-fancy) is about $120.
+That's what I'd get at this moment.
