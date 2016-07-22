@@ -30,10 +30,10 @@
 * Set up to login automatically.
 ** It stopped working.  Later went into settings, turned it off and on, then it worked.
 * Sudo:  /etc/sudoers.d/sclark (owner root.root, mode 0440):
-** sclark ALL = (ALL:ALL) NOPASSWD: ALL
+** <code>sclark ALL = (ALL:ALL) NOPASSWD: ALL</code>
 * Mount host filesystem:  /etc/fstab: 
 ** Ran into some trouble, it wouldn’t boot but went into single user mode (“emergency mode”).  This seems due to the attempt to auto mount C_DRIVE.  Changed the option from auto to noauto and mounted by hand after boot.  Works just fine.  I can’t find any option to mount it later in the boot process.
-** C_DRIVE /mnt/host vboxsf rw,uid=sclark,gid=sclark,noauto 0 0
+** <code>C_DRIVE /mnt/host vboxsf rw,uid=sclark,gid=sclark,noauto 0 0</code>
 * Misc. setup:
 ** Remove crap icons in task bar, add terminal
 ** Change terminal font size to 10
@@ -50,7 +50,7 @@
 *** Search – Turn off online search results
 ** Details –> Removable Media
 *** Never prompt or start programs
-* Install packages:  (sudo apt-get install)
+* Install packages:  (<code>sudo apt-get install</code>)
 ** git
 ** vim-gnome
 ** metacity (old, lightweight window manager)
